@@ -84,4 +84,4 @@ CareerPath_AI/
 - The project is a research prototype. Its career catalogue is an illustrative reference dataset, not a verified labour-market source. Recommendation match scores are not measured prediction accuracy. Research statistics describe only eligible, consented records stored in the local installation.
 - GitHub Pages cannot run this Flask/Python backend. For a public live website, deploy the Flask app to a Python-capable host and configure persistent storage, secrets, and HTTPS.
 
-If you found CareerPath AI useful or insightful, consider giving this Project repository a ⭐ star on GitHub!
+🌟If you found CareerPath AI useful or insightful, consider giving this Project repository a ⭐ star on GitHub!
