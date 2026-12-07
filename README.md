@@ -1,5 +1,5 @@
 # CareerPath AI — Project
-
+CareerPath AI is an intelligent career guidance and recommendation web application built with Python and Flask. It analyzes students' education, skills, interests, and aptitude to provide personalized career recommendations, skill-gap analysis, and career insights through an interactive research dashboard.
 A Flask-based career assessment and explainable career recommendation website, with a research dashboard, SQLite persistence, reference datasets, and a modular API.
 
 ## Included
@@ -82,3 +82,5 @@ CareerPath_AI/
 - Do not upload `.env`, `.db`/`.sqlite3` files, participant exports, or secrets to GitHub.
 - The project is a research prototype. Its career catalogue is an illustrative reference dataset, not a verified labour-market source. Recommendation match scores are not measured prediction accuracy. Research statistics describe only eligible, consented records stored in the local installation.
 - GitHub Pages cannot run this Flask/Python backend. For a public live website, deploy the Flask app to a Python-capable host and configure persistent storage, secrets, and HTTPS.
+
+If you found CareerPath AI useful or insightful, consider giving this Project repository a ⭐ star on GitHub!
