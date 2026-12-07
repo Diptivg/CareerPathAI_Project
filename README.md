@@ -1,4 +1,4 @@
-# CareerPath AI — Enhanced Research Project
+# CareerPath AI — Project
 
 A Flask-based career assessment and explainable career recommendation website, with a research dashboard, SQLite persistence, reference datasets, and a modular API.
 
